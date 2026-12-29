@@ -1,0 +1,28 @@
+# Data anotasi dan hasil preprocessing (berisi teks tweet, tidak dipublikasikan)
+data/
+*.xlsx
+!contoh_data/*.xlsx
+
+# Model, checkpoint, dan keluaran pelatihan (terlalu besar untuk GitHub)
+output/
+model_*/
+checkpoints_*/
+test_set_*.csv
+
+# Kredensial dan sesi login (jangan pernah diunggah)
+.env
+*.env
+cookies*
+auth*.json
+storage_state*.json
+
+# Berkas Python dan notebook
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Berkas sistem
+.DS_Store
+Thumbs.db

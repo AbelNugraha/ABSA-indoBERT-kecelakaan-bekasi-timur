@@ -1,0 +1,57 @@
+{
+  "task": "aspek",
+  "timestamp": "2026-07-10 13:18:56",
+  "model": "indobenchmark/indobert-base-p2",
+  "num_labels": 5,
+  "train_size": 585,
+  "val_size": 125,
+  "test_size": 126,
+  "classification_report": "                  precision    recall  f1-score   support\n\n       prasarana     0.7778    0.7500    0.7636        28\n          sarana     0.6667    0.7692    0.7143        13\n    sdm_operator     0.5714    0.5714    0.5714        14\nfaktor_eksternal     0.9062    0.7073    0.7945        41\n       kebijakan     0.6053    0.7667    0.6765        30\n\n        accuracy                         0.7222       126\n       macro avg     0.7055    0.7129    0.7041       126\n    weighted avg     0.7441    0.7222    0.7265       126\n",
+  "confusion_matrix": [
+    [
+      21,
+      1,
+      1,
+      0,
+      5
+    ],
+    [
+      1,
+      10,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      8,
+      1,
+      2
+    ],
+    [
+      3,
+      0,
+      1,
+      29,
+      8
+    ],
+    [
+      0,
+      3,
+      2,
+      2,
+      23
+    ]
+  ],
+  "label_names": [
+    "prasarana",
+    "sarana",
+    "sdm_operator",
+    "faktor_eksternal",
+    "kebijakan"
+  ],
+  "accuracy": 0.7222222222222222,
+  "f1_macro": 0.7040683571062297,
+  "f1_weighted": 0.726484068097974
+}
