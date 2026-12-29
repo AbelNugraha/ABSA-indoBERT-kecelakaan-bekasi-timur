@@ -35,7 +35,7 @@ Tujuan:
 - **Data untuk pelatihan:** baris dengan label aspek `tidak_relevan` atau label di luar daftar di atas tidak dipakai, dan teks hasil preprocessing yang lebih pendek dari 3 karakter dibuang. Kedua model dilatih pada **himpunan data yang sama**, sekitar 836 baris.
 - **Distribusi kelas:** timpang. Pada data uji sentimen, 85 dari 126 baris (67,5%) negatif; pada data uji aspek, kelas terbesar adalah `faktor_eksternal` (41 dari 126, 32,5%) dan terkecil `sarana` (13 dari 126, 10,3%). Pembagian bersifat stratified, sehingga proporsi ini mendekati sebaran dataset.
 
-> **Data tweet tidak disertakan di repository ini.** Alasannya ketentuan platform dan privasi pengguna. Jika diperlukan contoh, hanya baris yang sudah dianonimkan yang disimpan di `contoh_data/` ([isi atau hapus bagian ini]).
+> **Data tweet tidak disertakan di repository ini.** Alasannya ketentuan platform dan privasi pengguna.
 
 ## Metode
 
@@ -128,7 +128,7 @@ Grafik analisis dataset dan evaluasi model ada di folder `figures/`.
 └── contoh_data/               # opsional, hanya data yang sudah dianonimkan
 ```
 
-Folder `data/` (dataset anotasi) dan `output/` (model dan checkpoint) dikecualikan oleh `.gitignore`. Bobot model disimpan di [tautan Google Drive atau Hugging Face].
+Folder `data/` (dataset anotasi) dan `output/` (model dan checkpoint) dikecualikan oleh `.gitignore`.
 
 ## Cara menjalankan ulang
 
@@ -155,4 +155,4 @@ Data berasal dari tweet publik. Identitas pengguna tidak dipublikasikan di repos
 
 ## Penulis
 
-[Nama]. S1 Teknik Informatika, Universitas Dian Nuswantoro. [Email / LinkedIn]
+[Abel Khalil Nugraha]. S1 Teknik Informatika, Universitas Dian Nuswantoro. [Email: abelnugraha40@gmail.com / LinkedIn: Abel Nugraha]
