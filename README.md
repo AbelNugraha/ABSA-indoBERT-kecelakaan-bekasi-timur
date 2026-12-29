@@ -155,4 +155,4 @@ Data berasal dari tweet publik. Identitas pengguna tidak dipublikasikan di repos
 
 ## Penulis
 
-[Abel Khalil Nugraha]. S1 Teknik Informatika, Universitas Dian Nuswantoro. [Email: abelnugraha40@gmail.com / LinkedIn: Abel Nugraha]
+Abel Khalil Nugraha. S1 Teknik Informatika, Universitas Dian Nuswantoro. Email: abelnugraha40@gmail.com / LinkedIn: Abel Nugraha
